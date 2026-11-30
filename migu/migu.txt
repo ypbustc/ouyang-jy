@@ -1,4 +1,4 @@
-# 咪咕直播源 - 生成时间: 2026-11-29 08:58:39
+# 咪咕直播源 - 生成时间: 2026-11-30 10:07:12
 ##################################################
 
 
@@ -13,3 +13,4 @@
 # 陕西频道
 
 # 其它频道
+24小时城市联赛轮播台,http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/50/20240603/index.m3u8?msisdn=20261130181147a11cf82654ea4fcab5e4d05055f575cf&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261130181147&Channel_ID=0116_2600033500-99000-201600010010028&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=52.176.37.70&SecurityKey=20261130181147&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5c73200d4ed1f007047fe77293f8d3e0&ddCalcu=05ecv37ad3l82af0309d247e7de1ff704007&sv=10004&ct=android
