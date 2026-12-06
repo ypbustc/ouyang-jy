@@ -1,4 +1,4 @@
-# 咪咕直播源 - 生成时间: 2026-12-05 09:25:04
+# 咪咕直播源 - 生成时间: 2026-12-06 09:05:04
 ##################################################
 
 
@@ -13,4 +13,4 @@
 # 陕西频道
 
 # 其它频道
-24小时城市联赛轮播台,http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/50/20240603/index.m3u8?msisdn=20261205173046227b120e7bb24b72b9dfca69f287ca0c&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261205173046&Channel_ID=0116_2600033500-99000-201600010010028&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=20.81.183.33&SecurityKey=20261205173046&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f19fe11434c7b1277edbf3ebcb3275eb&ddCalcu=bfe1v59a7fl2ea31b1c4b3e43cf7bbd1e277&sv=10004&ct=android
+24小时城市联赛轮播台,http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/50/20240603/index.m3u8?msisdn=20261206171030e72f9d44935d459e92e772f0a4012a86&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261206171030&Channel_ID=0116_2600033500-99000-201600010010028&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=52.165.250.248&SecurityKey=20261206171030&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=WX-A1-9.11.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=833be12d3dac342f8ffc42dc006b4cd9&ddCalcu=98d3vc3a4blbea61020dc3dd2a4cc3f4f28f&sv=10004&ct=android
